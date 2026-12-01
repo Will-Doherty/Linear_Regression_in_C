@@ -1,0 +1,14 @@
+AGENTS.md
+.vscode/
+.DS_Store
+
+# Build outputs
+*.exe
+*.o
+*.obj
+*.dSYM/
+/matrix
+
+# Local scratch files
+/matrix 2.h
+/random.c
